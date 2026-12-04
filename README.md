@@ -1,5 +1,5 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=AREEBA%20SUNDAL&fontSize=64&fontColor=22d3ee&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Full-Stack&descSize=20&descAlignY=64&descColor=e2e8f0&animation=twinkling" alt="Areeba Sundal"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e0f2fe,50:ede9fe,100:fce7f3&height=170&section=header&text=AREEBA%20SUNDAL&fontSize=54&fontColor=000000&fontAlignY=40&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Full-Stack&descSize=18&descAlignY=62&descColor=000000" alt="Areeba Sundal"/>
 
 <div align="center">
 
@@ -132,7 +132,10 @@ I'm also the co-founder of **Algoligence**, where we build AI solutions for busi
 <br/>
 
 <!-- ===================== STEP & STYL ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:831843,100:1e1b4b&height=130&section=header&text=Step%20%26%20Styl&fontSize=42&fontColor=ffffff&desc=Full-stack%20luxury%20footwear%20e-commerce&descSize=17&descAlignY=72&animation=fadeIn"/>
+---
+
+### 👟 Step & Styl
+*Full-stack luxury footwear e-commerce*
 
 <div align="center">
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
@@ -207,7 +210,10 @@ flowchart LR
 <br/><br/>
 
 <!-- ===================== DEEPSHIELD ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0c4a6e,100:4c1d95&height=130&section=header&text=DeepShield&fontSize=42&fontColor=ffffff&desc=AI-powered%20deepfake%20detection%20for%20images%20and%20video&descSize=17&descAlignY=72&animation=fadeIn"/>
+---
+
+### 🛡️ DeepShield
+*AI-powered deepfake detection for images and video*
 
 <div align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
@@ -315,7 +321,10 @@ sequenceDiagram
 <br/><br/>
 
 <!-- ===================== WEAPON DETECTION ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:7f1d1d,100:0f172a&height=130&section=header&text=Edge%20Weapon%20Detection&fontSize=40&fontColor=ffffff&desc=Real-time%20YOLO11n%20surveillance%20on%20Raspberry%20Pi%20%2B%20Hailo-8L&descSize=17&descAlignY=72&animation=fadeIn"/>
+---
+
+### 🎯 Edge Weapon Detection
+*Real-time YOLO11n surveillance on Raspberry Pi + Hailo-8L*
 
 <div align="center">
 <img src="https://img.shields.io/badge/YOLO11n-111F68?style=flat-square&logoColor=white"/>
@@ -453,7 +462,10 @@ The trained model is exported to **ONNX**, quantized to **INT8**, and compiled f
 <br/><br/>
 
 <!-- ===================== ALGOLIGENCE ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:064e3b,100:0f172a&height=130&section=header&text=Algoligence&fontSize=42&fontColor=ffffff&desc=AI-powered%20SaaS%20platform%20%C2%B7%20Co-founder%20%26%20CSO&descSize=17&descAlignY=72&animation=fadeIn"/>
+---
+
+### 🌐 Algoligence
+*AI-powered SaaS platform · Co-founder & CSO*
 
 <div align="center">
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
