@@ -1,4 +1,4 @@
-<!-- ============ HEADER ============ --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Areeba%20Sundal&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Full-Stack&descSize=20&descAlignY=60&animation=fadeIn" alt="header"/> <div align="center"> <a href="https://github.com/areebaa7"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=50&lines=Training+vision+models+that+actually+ship;Optimizing+YOLO+for+Raspberry+Pi+%2B+Hailo-8L;Detecting+deepfakes+with+CNN-ViT+%2B+LSTM;Building+AI+products+end+to+end" alt="typing"/> </a> <br/> <img src="https://komarev.com/ghpvc/?username=areebaa7&label=Profile%20Views&color=00b8d4&style=for-the-badge" alt="views"/> <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%7C%20CV%20%7C%20Full--Stack%20Roles-00e676?style=for-the-badge" alt="open to work"/>
+<!-- ============ HEADER ============ --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Areeba%20Sundal&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Full-Stack&descSize=20&descAlignY=60&animation=fadeIn" alt="header"/> <div align="center"> <a href="https://github.com/areebaa7"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=50&lines=Training+vision+models+that+actually+ship;Optimizing+YOLO+for+Raspberry+Pi+%2B+Hailo-8L;Detecting+deepfakes+with+CNN-ViT+%2B+LSTM;Building+AI+products+end+to+end" alt="typing"/> </a> <br/> <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%7C%20CV%20%7C%20Full--Stack%20Roles-00e676?style=for-the-badge" alt="open to work"/>
 
 <br/><br/>
 
@@ -6,14 +6,13 @@
 
 </div> <br/>
 👩‍💻 About Me
-python
-class Areeba:
-    role      = "AI/ML Engineer @ VC-Tech"
-    startup   = "Co-founder & CSO @ Algoligence"
-    education = "BS Software Engineering, COMSATS (2026)"
-    focus     = ["Computer Vision", "Edge AI", "Deepfake Detection", "Full-Stack"]
-    superpower = "Data -> Model -> Optimization -> Deployment, solo if needed"
-    status    = "Open to AI/ML & CV roles + research collabs"
+	
+💼 Role	AI/ML Engineer @ VC-Tech
+🚀 Startup	Co-founder & CSO @ Algoligence
+🎓 Education	BS Software Engineering, COMSATS (2026)
+🎯 Focus	Computer Vision · Edge AI · Deepfake Detection · Full-Stack
+⚙️ Superpower	Data → Model → Optimization → Deployment, solo if needed
+🟢 Status	Open to AI/ML & CV roles + research collabs
 🔭 Building real-time detection systems for edge hardware (<80 ms, <50 MB on Raspberry Pi)
 🚀 Growing Algoligence, an AI-powered SaaS startup
 🧪 Exploring multimodal fusion for depression & anxiety detection (research stage)
@@ -89,7 +88,7 @@ Deployment	ONNX → INT8 → Hailo-8L on Raspberry Pi (HailoRT)
 🧠 What I Do
 <details open> <summary><b>🗂️ Data</b></summary> <br/>Collection, annotation, cleaning, class balancing and quality audits. 10,000+ images curated and annotated. </details> <details> <summary><b>🧪 Modeling</b></summary> <br/>CNNs, Vision Transformers, LSTMs, transfer learning, YOLOv8 / YOLO11, rigorous evaluation and benchmarking. </details> <details> <summary><b>⚡ Optimization & Edge</b></summary> <br/>ONNX export, INT8 quantization, Hailo-8L acceleration. Under 80 ms latency and under 50 MB footprint on Raspberry Pi. </details> <details> <summary><b>🔌 Serving & Product</b></summary> <br/>Async FastAPI / Flask inference servers with error logging, plus React/TypeScript web apps and Flutter mobile apps around the models. </details> <br/>
 📈 GitHub Stats
-<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=areebaa7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebaa7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" /> <br/> <img src="https://streak-stats.demolab.com?user=areebaa7&theme=tokyonight&hide_border=true" /> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=areebaa7&theme=tokyo-night&hide_border=true&area=true" width="100%" /> </div> <br/>
+<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=areebaa7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebaa7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" /> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=areebaa7&theme=tokyo-night&hide_border=true&area=true" width="100%" /> </div> <br/>
 🤝 Let's Connect
 
 I'm always up for talking about computer vision, edge deployment, or building AI products end to end.
