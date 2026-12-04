@@ -1,80 +1,101 @@
-README
- · MD
-<h1 align="center">Areeba Sundal</h1> <p align="center"> <b>AI/ML Engineer · Computer Vision & Edge AI · Full-Stack Developer</b><br/> I build vision models, optimize them for edge devices, and ship the full product around them. </p> <p align="center"> <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:areebasundal7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
-About
+<!-- ============ HEADER ============ --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Areeba%20Sundal&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Edge%20AI%20%C2%B7%20Full-Stack&descSize=20&descAlignY=60&animation=fadeIn" alt="header"/> <div align="center"> <a href="https://github.com/areebaa7"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=50&lines=Training+vision+models+that+actually+ship;Optimizing+YOLO+for+Raspberry+Pi+%2B+Hailo-8L;Detecting+deepfakes+with+CNN-ViT+%2B+LSTM;Building+AI+products+end+to+end" alt="typing"/> </a> <br/> <img src="https://komarev.com/ghpvc/?username=areebaa7&label=Profile%20Views&color=00b8d4&style=for-the-badge" alt="views"/> <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%7C%20CV%20%7C%20Full--Stack%20Roles-00e676?style=for-the-badge" alt="open to work"/>
 
-Software Engineering graduate (COMSATS University Islamabad, 2026) with hands-on experience across the whole ML lifecycle: dataset curation and annotation, model training and evaluation, optimization, edge deployment, and the backend and apps that serve the results.
+<br/><br/>
 
-Currently an AI/ML Engineer at Visual Computing Technology (VC-Tech), working on object detection and edge AI.
-Co-founder & Chief Solutions Officer at Algoligence, an AI-powered SaaS startup.
-Focused on computer vision, intelligent monitoring, and real-world safety applications.
-Open to AI/ML engineering, computer vision, and full-stack roles, plus research collaborations.
-Featured Projects
-DeepShield: AI-Powered Deepfake Detection (FYP)
+<a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:areebasundal7@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://github.com/areebaa7"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-Dual-model system: a hybrid CNN-ViT for image deepfakes and a ResNeXt50-LSTM for video-based temporal analysis, served through a Flask/FastAPI backend and a cross-platform Flutter app with Firebase auth, cloud storage, and PDF report generation.
+</div> <br/>
+👩‍💻 About Me
+python
+class Areeba:
+    role      = "AI/ML Engineer @ VC-Tech"
+    startup   = "Co-founder & CSO @ Algoligence"
+    education = "BS Software Engineering, COMSATS (2026)"
+    focus     = ["Computer Vision", "Edge AI", "Deepfake Detection", "Full-Stack"]
+    superpower = "Data -> Model -> Optimization -> Deployment, solo if needed"
+    status    = "Open to AI/ML & CV roles + research collabs"
+🔭 Building real-time detection systems for edge hardware (<80 ms, <50 MB on Raspberry Pi)
+🚀 Growing Algoligence, an AI-powered SaaS startup
+🧪 Exploring multimodal fusion for depression & anxiety detection (research stage)
+📫 Reach me: areebasundal7@gmail.com
+<br/>
+🛠️ Tech Stack
+<div align="center">
 
-PyTorch ViT ResNeXt50 LSTM Flask Flutter Firebase
+Languages<br/> <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,dart&perline=10" /><br/><br/>
 
-Algoligence: AI SaaS Platform
+ML · Computer Vision · Edge AI<br/> <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,raspberrypi&perline=10" /><br/> <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white"/> <img src="https://img.shields.io/badge/YOLO11-00FFFF?style=for-the-badge&logoColor=black"/> <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white"/> <img src="https://img.shields.io/badge/Hailo--8L-0A0A0A?style=for-the-badge"/> <img src="https://img.shields.io/badge/INT8_Quantization-555555?style=for-the-badge"/> <br/><br/>
 
-Responsive marketing and product site for an AI SaaS startup, built with a custom design system and smooth motion. Architected the technical roadmap and integrated custom ML models and APIs for workflow automation.
+Backend & Deployment<br/> <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,docker,mysql,firebase&perline=10" /><br/><br/>
 
-React TypeScript Tailwind CSS Framer Motion
+Frontend & Mobile<br/> <img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter&perline=10" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/><br/><br/>
 
-Weapon Detection on the Edge (industry project, details sanitized)
+Tools<br/> <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=10" />
 
-Real-time people and weapon detection pipeline for camera feeds, built at VC-Tech. Client code and data are private; this is the public summary.
+</div> <br/>
+🚀 Featured Projects
+<table> <tr> <td width="50%" valign="top">
+🛡️ DeepShield
 
+AI deepfake detection (FYP)
+
+Dual-model system: hybrid CNN-ViT for images + ResNeXt50-LSTM for video. Flask/FastAPI backend, Flutter app with Firebase auth, cloud storage and PDF reports.
+
+PyTorch ViT LSTM Flask Flutter Firebase
+
+🔗 View Repo
+
+</td> <td width="50%" valign="top">
+🌐 Algoligence
+
+AI SaaS platform
+
+Responsive product site with a custom design system and smooth motion. Defined the architecture, roadmap and AI feature set as co-founder & CSO.
+
+React TypeScript Tailwind Framer Motion
+
+🔗 View Repo
+
+</td> </tr> <tr> <td width="50%" valign="top">
+🎯 Edge Weapon Detection
+
+Industry project (details sanitized)
+
+Real-time people & weapon detection on camera feeds. YOLO11n, ONNX, INT8 quantization, Hailo-8L on Raspberry Pi.
+
+YOLO11n ONNX Hailo-8L HailoRT
+
+Client code is private; metrics below.
+
+</td> <td width="50%" valign="top">
+👁️ VisionGuard · 💬 SentimentScope
+
+Detection + NLP
+
+VisionGuard: real-time YOLOv8 video detection.<br/> SentimentScope: BERT-based sentiment analysis.
+
+YOLOv8 OpenCV BERT
+
+🔗 VisionGuard · 🔗 SentimentScope
+
+</td> </tr> </table> <details> <summary><b>📊 Click to expand: Edge Weapon Detection results</b></summary> <br/>
 Metric	Result
 Model	YOLO11n, 4 detection classes
-Dataset	35,940 images cleaned and rebalanced
+Dataset	35,940 images cleaned & rebalanced
 Accuracy	87.2% mAP@50 (held-out test set)
 Inference	2.4 ms
-Deployment	ONNX → INT8 quantization → Hailo-8L on Raspberry Pi (HailoRT)
-VisionGuard: Real-Time Object Detection
+Deployment	ONNX → INT8 → Hailo-8L on Raspberry Pi (HailoRT)
+</details> <br/>
+🧠 What I Do
+<details open> <summary><b>🗂️ Data</b></summary> <br/>Collection, annotation, cleaning, class balancing and quality audits. 10,000+ images curated and annotated. </details> <details> <summary><b>🧪 Modeling</b></summary> <br/>CNNs, Vision Transformers, LSTMs, transfer learning, YOLOv8 / YOLO11, rigorous evaluation and benchmarking. </details> <details> <summary><b>⚡ Optimization & Edge</b></summary> <br/>ONNX export, INT8 quantization, Hailo-8L acceleration. Under 80 ms latency and under 50 MB footprint on Raspberry Pi. </details> <details> <summary><b>🔌 Serving & Product</b></summary> <br/>Async FastAPI / Flask inference servers with error logging, plus React/TypeScript web apps and Flutter mobile apps around the models. </details> <br/>
+📈 GitHub Stats
+<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=areebaa7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebaa7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" /> <br/> <img src="https://streak-stats.demolab.com?user=areebaa7&theme=tokyonight&hide_border=true" /> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=areebaa7&theme=tokyo-night&hide_border=true&area=true" width="100%" /> </div> <br/>
+🤝 Let's Connect
 
-YOLOv8-based detection pipeline for real-time video streams.
+I'm always up for talking about computer vision, edge deployment, or building AI products end to end.
 
-SentimentScope: BERT-Based NLP
+<div align="center">
 
-Sentiment analysis with a fine-tuned BERT model.
+📧 areebasundal7@gmail.com
 
-Tech Stack
-
-Languages
-
-Show Image Show Image Show Image Show Image Show Image
-
-ML / Computer Vision
-
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
-Edge AI
-
-Show Image Show Image Show Image
-
-Backend & Deployment
-
-Show Image Show Image Show Image Show Image Show Image Show Image
-
-Frontend & Mobile
-
-Show Image Show Image Show Image Show Image
-
-What I Do
-Area	Focus
-Data	Collection, annotation, cleaning, class balancing, quality audits (10,000+ images curated and annotated)
-Modeling	CNNs, Vision Transformers, LSTMs, transfer learning, YOLOv8 / YOLO11
-Optimization	ONNX export, INT8 quantization, latency and footprint benchmarking (under 80 ms, under 50 MB on Raspberry Pi)
-Serving	FastAPI / Flask inference servers with async request handling and error logging
-Product	React/TypeScript web apps and Flutter mobile apps around the models
-Currently
-Building and deploying computer vision systems for edge hardware
-Growing Algoligence as Co-founder & CSO
-Exploring multimodal fusion for depression and anxiety detection (research proposal stage)
-Let's Connect
-
-I'm happy to talk about computer vision, edge deployment, or building AI products end to end.
-
-📧 areebasundal7@gmail.com · 🌐 Portfolio · 💼 LinkedIn
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/> </div>
