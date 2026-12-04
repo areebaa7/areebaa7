@@ -22,6 +22,18 @@
 
 <br/>
 
+<div align="center">
+
+<a href="#-about-me"><img src="https://img.shields.io/badge/About-1f6feb?style=flat-square"/></a>
+<a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/Stack-1f6feb?style=flat-square"/></a>
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-1f6feb?style=flat-square"/></a>
+<a href="#-what-i-do"><img src="https://img.shields.io/badge/What_I_Do-1f6feb?style=flat-square"/></a>
+<a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-1f6feb?style=flat-square"/></a>
+
+</div>
+
+<br/>
+
 ## 👩‍💻 About Me
 
 Hi, I'm Areeba 👋 I'm an **AI Engineer and Full-Stack Developer** who loves turning AI ideas into real products people can use.
@@ -59,10 +71,10 @@ I'm also the co-founder of **Algoligence**, where we build AI solutions for busi
 <br/><br/>
 
 **Backend & Deployment**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,docker,mysql,firebase&perline=10" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,prisma,postgres,mysql,firebase,docker&perline=10" /><br/><br/>
 
 **Frontend & Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter&perline=10" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,flutter,vercel&perline=10" />
 <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/><br/><br/>
 
 **Tools**<br/>
@@ -78,16 +90,30 @@ I'm also the co-founder of **Algoligence**, where we build AI solutions for busi
 <tr>
 <td width="50%" valign="top">
 
+### 👟 Step & Styl
+**Full-stack luxury footwear e-commerce**
+
+A complete online store with variant inventory, a multi-stage order lifecycle, email notifications and an admin dashboard. Built mobile-first and deployed on Vercel.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Tailwind` `Cloudinary`
+
+[🔗 View Repo](https://github.com/areebaa7/YOUR-STEPSTYL-REPO) · [🌐 Live Site](https://YOUR-STEPSTYL-URL)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🛡️ DeepShield
 **AI deepfake detection (FYP)**
 
-Dual-model system: hybrid **CNN-ViT** for images + **ResNeXt50-LSTM** for video. Flask/FastAPI backend, **Flutter** app with Firebase auth, cloud storage and PDF reports.
+Dual-model system: hybrid **CNN-ViT** for images and **ResNeXt50-LSTM** for video. Flask backend and a **Flutter** app with Firebase auth, cloud storage and PDF reports.
 
 `PyTorch` `ViT` `LSTM` `Flask` `Flutter` `Firebase`
 
 [🔗 View Repo](https://github.com/areebaa7/YOUR-DEEPSHIELD-REPO)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌐 Algoligence
@@ -100,47 +126,64 @@ Responsive product site with a custom design system and smooth motion. Defined t
 [🔗 View Repo](https://github.com/areebaa7/YOUR-ALGOLIGENCE-REPO)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎯 Edge Weapon Detection
 **Industry project (details sanitized)**
 
-Real-time people & weapon detection on camera feeds. YOLO11n, ONNX, INT8 quantization, Hailo-8L on Raspberry Pi.
+Real-time people and weapon detection on camera feeds, optimized to run on a Raspberry Pi with a Hailo-8L accelerator.
 
-`YOLO11n` `ONNX` `Hailo-8L` `HailoRT`
+`YOLO11n` `ONNX` `Hailo-8L` `Raspberry Pi`
 
-*Client code is private; metrics below.*
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ VisionGuard · 💬 SentimentScope
-**Detection + NLP**
-
-VisionGuard: real-time YOLOv8 video detection.<br/>
-SentimentScope: BERT-based sentiment analysis.
-
-`YOLOv8` `OpenCV` `BERT`
-
-[🔗 VisionGuard](https://github.com/areebaa7/YOUR-VISIONGUARD-REPO) · [🔗 SentimentScope](https://github.com/areebaa7/YOUR-SENTIMENTSCOPE-REPO)
+*Client code is private; summary only.*
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>📊 Click to expand: Edge Weapon Detection results</b></summary>
 <br/>
+
+### 🔍 Project Deep Dives
+*Click a project to expand.*
+
+<details>
+<summary><b>👟 Step & Styl: how it's built</b></summary>
+<br/>
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Node.js · Prisma ORM · PostgreSQL · Cloudinary · Google Tag Manager · Vercel
+
+| Area | What I built |
+|---|---|
+| 🗄️ **Architecture & Database** | End-to-end platform on Next.js, TypeScript, Prisma and PostgreSQL with ACID-compliant order transactions, variant inventory management and zero-disruption checkout |
+| 📦 **Orders & Admin Panel** | Multi-stage order lifecycle (Processing → Shipped → Delivered → Undelivered/Return), automated transactional emails, bank-transfer proof verification, and a role-based admin dashboard for products, hero banners and order statuses |
+| 📱 **Storefront & UI/UX** | Modular mobile-first components, standardized 4:5 (1080×1350) hero banners, synchronized product carousels, category routing (Men, Women, Kids, Global Sale), size/color variant deduplication and dynamic discount calculation |
+| ⚡ **Performance, SEO & Analytics** | Better Core Web Vitals through lazy loading, Cloudinary asset optimization, memoized catalog rendering and dynamic SEO metadata, with Google Tag Manager wired in through the Next.js root layout |
+
+</details>
+
+<details>
+<summary><b>🛡️ DeepShield: how it works</b></summary>
+<br/>
+
+1. **Image path:** a hybrid CNN-ViT model classifies images as real or fake.
+2. **Video path:** ResNeXt50 extracts frame features and an LSTM models the sequence over time.
+3. **Backend:** Flask REST APIs handle asynchronous media uploads and model inference.
+4. **App:** a Flutter client with Firebase Authentication, cloud storage and downloadable PDF reports.
+
+</details>
+
+<details>
+<summary><b>🎯 Edge Weapon Detection: pipeline & results</b></summary>
+<br/>
+
+**Pipeline:** annotated dataset → YOLO11n training → ONNX export → INT8 quantization → Hailo-8L acceleration → Raspberry Pi with HailoRT for live camera alerts.
 
 | Metric | Result |
 |---|---|
 | Model | YOLO11n, 4 detection classes |
-| Dataset | 35,940 images cleaned & rebalanced |
+| Dataset | 35,940 images cleaned and rebalanced |
 | Accuracy | **87.2% mAP@50** (held-out test set) |
 | Inference | **2.4 ms** |
-| Deployment | ONNX → INT8 → Hailo-8L on Raspberry Pi (HailoRT) |
 
 </details>
 
@@ -160,28 +203,35 @@ SentimentScope: BERT-based sentiment analysis.
 
 <details>
 <summary><b>⚡ Optimization & Edge</b></summary>
-<br/>ONNX export, INT8 quantization, Hailo-8L acceleration. Under 80 ms latency and under 50 MB footprint on Raspberry Pi.
+<br/>ONNX export, INT8 quantization and Hailo-8L acceleration, tuned to run in real time on a Raspberry Pi.
 </details>
 
 <details>
-<summary><b>🔌 Serving & Product</b></summary>
-<br/>Async FastAPI / Flask inference servers with error logging, plus React/TypeScript web apps and Flutter mobile apps around the models.
+<summary><b>🔌 Serving & Backend</b></summary>
+<br/>Async FastAPI / Flask inference servers with error logging, Node.js APIs, and databases with Prisma, PostgreSQL and MySQL.
+</details>
+
+<details>
+<summary><b>🛍️ Full-Stack Products</b></summary>
+<br/>Storefronts, dashboards and SaaS sites in Next.js / React / TypeScript, plus Flutter mobile apps, from design to deployment.
 </details>
 
 <br/>
 
-## 📈 GitHub Stats
+## 🧭 Journey
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=areebaa7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebaa7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
+<details>
+<summary><b>Click to expand my timeline</b></summary>
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=areebaa7&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+| When | What |
+|---|---|
+| **2022 – 2026** | BS Software Engineering, COMSATS University Islamabad |
+| **2024 – 2025** | Built **DeepShield**, my final year project |
+| **2026** | AI/ML Engineer at **Visual Computing Technology (VC-Tech)** |
+| **2026 – Now** | Co-founder & CSO of **Algoligence** |
 
-</div>
+</details>
 
 <br/>
 
